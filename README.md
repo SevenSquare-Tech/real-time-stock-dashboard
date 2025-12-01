@@ -5,7 +5,7 @@ If you find this project helpful, make sure to explore
 -   60+ technical indicators
 -   Advanced drawing tools
 
----
+[Here's the Complete Guide to Build a Live Stock Price Dashboard in ReactJs.](https://www.sevensquaretech.com/reactjs-live-stock-price-dashboard-websocket-github-code/)
 
 ## 🚀 Features
 
